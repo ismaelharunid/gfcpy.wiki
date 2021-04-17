@@ -1,31 +1,6 @@
 ## Welcome to the gfcpy wiki!
 
-<style>
-table.prime-table {
-  width: -webkit-fill-available;
-}
-table.prime-table, table.prime-table td {
-  border: 1px black solid;
-}
-table.prime-table td * {
-  font-size: 18px;
-}
-table.prime-table td sup {
-  font-size: 12px;
-}
-table.prime-table span.number {
-  display: inline-block;
-  text-align: right;
-  width: 54px;
-}
-table.prime-table span.number::after {
-  content: " =";
-}
-table.prime-table span.factors {
-  padding-left: 9px;
-}
-</style>
-</head><body><table class="prime-table">
+<table class="prime-table">
 <caption>Factors for 1 through 105</caption><tbody><tr><td><span class="number">1</span><span class="factors">1<sup>1</sup></span></td><td><span class="number">2</span><span class="factors">2<sup>1</sup></span></td><td><span class="number">3</span><span class="factors">3<sup>1</sup></span></td><td><span class="number">4</span><span class="factors">2<sup>2</sup></span></td><td><span class="number">5</span><span class="factors">5<sup>1</sup></span></td></tr>
 
 <tr><td><span class="number">6</span><span class="factors">2<sup>1</sup> × 3<sup>1</sup></span></td><td><span class="number">7</span><span class="factors">7<sup>1</sup></span></td><td><span class="number">8</span><span class="factors">2<sup>3</sup></span></td><td><span class="number">9</span><span class="factors">3<sup>2</sup></span></td><td><span class="number">10</span><span class="factors">2<sup>1</sup> × 5<sup>1</sup></span></td></tr>
