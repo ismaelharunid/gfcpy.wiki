@@ -1,5 +1,4 @@
-## Welcome to the gfcpy wiki!
-
+Or see https://github.com/ismaelharunid/gfcpy/wiki/Factor-table-using-html for the html version.
 
 | Factors for 1 through 105 | |  |  |  | 
 | -- | -- | -- | -- | -- |
